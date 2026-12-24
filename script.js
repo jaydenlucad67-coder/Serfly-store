@@ -49,25 +49,18 @@ document.getElementById("shareSecondButton")
 const downloadButton =
     document.getElementById("downloadButton");
 
-downloadButton.addEventListener("click", () => {
+if (downloadButton) {
 
-    const apkPath =
-        "downloads/serfly-transport.apk";
+    downloadButton.addEventListener("click", () => {
 
-    const link = document.createElement("a");
+        const apkUrl =
+            "https://github.com/jaydenlucad67-coder/Serfly-store/releases/download/v1.0.0/app-release.apk";
 
-    link.href = apkPath;
-    link.download = "Serfly-Transport.apk";
+        window.location.href = apkUrl;
 
-    document.body.appendChild(link);
+    });
 
-    link.click();
-
-    link.remove();
-
-});
-
-
+}
 // ======================================
 // ANNÉE AUTOMATIQUE
 // ======================================
